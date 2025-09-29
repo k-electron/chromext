@@ -84,7 +84,7 @@ async function initializePopup() {
     resolutionDisplay.textContent = `${width}x${height}`;
 
     copyButton.addEventListener('click', () => {
-      const copyText = `-width=${width} -height=${height}`;
+      const copyText = `${width} x ${height}`;
       navigator.clipboard.writeText(copyText).then(
         () => {
           copyButton.textContent = 'Copied!';
